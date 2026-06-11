@@ -1,0 +1,11 @@
+{
+  "name": "lavc-maroua",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "build": "node scripts/build.mjs",
+    "lint": "node scripts/check.mjs"
+  }
+}
